@@ -11,7 +11,7 @@ public class HomeController
     public String home()
     {
         System.out.println("hey");
-        return "index.jsp";
+        return "index";
     }
 
     @RequestMapping("/add")
@@ -19,6 +19,6 @@ public class HomeController
     {
         int res= num1+num2;
         model.addAttribute("res", res);
-        return "result.jsp";
+        return "result";
     }
 }
